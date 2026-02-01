@@ -1,0 +1,5 @@
+{
+  "name": "藥局小精靈",
+  "description": "A pharmacy inventory request management system allowing pharmacists to report shortages, manage stockouts, and track replenishment status.",
+  "requestFramePermissions": []
+}
